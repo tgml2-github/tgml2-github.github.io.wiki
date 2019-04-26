@@ -1,1 +1,1 @@
-Welcome to the tgml2-github.github.io wiki!
+# Welcome to the TGML2 github and wiki training !
