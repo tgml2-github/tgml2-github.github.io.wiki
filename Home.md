@@ -1,4 +1,4 @@
-# Welcome to the TGML2 github and wiki training !
+# Welcome to TGML2 github and wiki training !
 ### Content
 * Git and Github
 * Git Command and Github Desktop
